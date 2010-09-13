@@ -1,1 +1,3 @@
 This repository contains everything you need to compile Transmission. The libevent library (svn:external in upstream) is folded in using subtree merge. So just git-clone and you're ready to build. This repository is not yet particularly useful if you want to work on Transmission and send patches upstream. For one, gitignore files are missing, and you'll have to pay special attention when creating patches not to include any of the git specific commits in your patches.
+
+The _master_ branch contains upstream Transmission svn plus libevent folded in like described above. The _updates_ branch is _master_ plus some of my changes, usually small fixes here and there.
