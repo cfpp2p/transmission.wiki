@@ -11,11 +11,12 @@ In the inspector's files pane of the _advanced_ or _experimental_ view you can t
 This can also be done in the _shift Admin_ view.
 
 All bug fixes currently in transmission trunk are included.
-Also included, among others, are many additional bug fixes and enhancements such as:
+Also included, among several others, are many additional bug fixes and enhancements not limited to:
 "Prefetching of magnetized metadata right away":https://trac.transmissionbt.com/ticket/3253#comment:11
 "Improve "No Data Found" error message and recovery behavior":https://trac.transmissionbt.com/ticket/4537#comment:4
 "Make it possible to choose what files to download after getting magnet metadata":https://trac.transmissionbt.com/ticket/4808#comment:10
 "Seeding progress bars do not show in Web UI":https://trac.transmissionbt.com/ticket/4621
+"The correct implentation of Blocklists loaded in Transmission should be used to filter DHT communication":https://trac.transmissionbt.com/ticket/4016
 and of course
 "Collect unwanted, but received, blocks in a separate file":https://trac.transmissionbt.com/ticket/532
 
