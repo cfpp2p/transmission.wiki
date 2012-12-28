@@ -1,6 +1,7 @@
 The _svn/trunk_ branch repository contains everything you need to compile Transmission. The libevent library (svn:external in upstream) is folded in using subtree merge. So just git-clone and you're ready to build. If you plan to submit patches upstream please pay special attention when creating them so that they do not include any of the git specific files. You can download the repository "here":https://github.com/cfpp2p/transmission/archive/svn/trunk.zip.
 
-For Mac users you'll find a pre-compiled version at "transmission ticket 532.":https://trac.transmissionbt.com/ticket/532#comment:174
+For Mac users you will find a pre-compiled version from transmission ticket 532. Download via the dropbox link at "comment 176":https://trac.transmissionbt.com/ticket/532#comment:176.
+A mirror is "here.":http://computerfixpro.com/Transmission_r13660.zip
 
 December 28, 2012
 And now in the "master branch":https://github.com/cfpp2p/transmission/tree/master is a customized web client for this _temporary PIECE_ fork version of transmission. Download the "repository files here":https://github.com/cfpp2p/transmission/archive/master.zip and replace the installed web-client files with those.
