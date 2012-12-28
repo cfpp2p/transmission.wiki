@@ -3,7 +3,7 @@ The _svn/trunk_ branch repository contains everything you need to compile Transm
 For Mac users you'll find a pre-compiled version at "transmission ticket 532.":https://trac.transmissionbt.com/ticket/532#comment:174
 
 December 28, 2012
-And now in the "master branch":https://github.com/cfpp2p/transmission/tree/master is a customized web client for this _temporary PIECE_ fork version of transmission. Download the "repository here":https://github.com/cfpp2p/transmission/archive/master.zip and replace the installed web-client files with those.
+And now in the "master branch":https://github.com/cfpp2p/transmission/tree/master is a customized web client for this _temporary PIECE_ fork version of transmission. Download the "repository files here":https://github.com/cfpp2p/transmission/archive/master.zip and replace the installed web-client files with those.
 
 In the inspector's files pane of the _advanced_ or _experimental_ view you can toggle the download state of the torrent's files.
 !http://computerfixpro.com/new-options-2.JPG(view selector)!
