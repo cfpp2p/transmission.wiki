@@ -1,1 +1,34 @@
-This repository contains everything you need to compile Transmission. The libevent library (svn:external in upstream) is folded in using subtree merge. So just git-clone and you're ready to build. If you plan to submit patches upstream please pay special attention when creating them so that they do not include any of the git specific files. A pristine, untouched mirror of the svn trunk exists in the _svn/trunk_ branch.
+The _svn/trunk_ branch repository contains everything you need to compile Transmission. The libevent library (svn:external in upstream) is folded in using subtree merge. So just git-clone and you're ready to build. If you plan to submit patches upstream please pay special attention when creating them so that they do not include any of the git specific files. You can download the repository "here":https://github.com/cfpp2p/transmission/archive/svn/trunk.zip.
+
+For Mac users you'll find a pre-compiled version at "transmission ticket 532.":https://trac.transmissionbt.com/ticket/532#comment:174
+
+December 28, 2012
+And now in the "master branch":https://github.com/cfpp2p/transmission/tree/master is a customized web client for this _temporary PIECE_ fork version of transmission. Download the "repository here":https://github.com/cfpp2p/transmission/archive/master.zip and replace the installed web-client files with those.
+
+In the inspector's files pane of the _advanced_ or _experimental_ view you can toggle the download state of the torrent's files.
+!http://computerfixpro.com/new-options-2.JPG(view selector)!
+This can also be done in the _shift Admin_ view.
+
+All bug fixes currently in transmission trunk are included.
+Also included, among others, are many additional bug fixes and enhancements such as:
+"Prefetching of magnetized metadata right away":https://trac.transmissionbt.com/ticket/3253#comment:11
+"Improve "No Data Found" error message and recovery behavior":https://trac.transmissionbt.com/ticket/4537#comment:4
+"Make it possible to choose what files to download after getting magnet metadata":https://trac.transmissionbt.com/ticket/4808#comment:10
+"Seeding progress bars do not show in Web UI":https://trac.transmissionbt.com/ticket/4621
+and of course
+"Collect unwanted, but received, blocks in a separate file":https://trac.transmissionbt.com/ticket/532
+
+
+With *_extreme_* care you can also toggle to a verify state from the "Normal View" of the customized web client.
+*Use this only when you know _exactly_ what you are doing!*
+!http://computerfixpro.com/new-options-1.JPG(view selector)!
+*Use this only when you know exactly what you are doing!*
+Take this warning seriously.
+Since the piece data itself is not checked against the checksums    
+in the torrent, using this function with partially complete files     
+will result in bad data being sent to peers. This is not what    
+you want. Take extra care when using this function, or just use
+tr_torrentVerify()
+
+
+
