@@ -11,6 +11,8 @@ In the inspector's files pane of the _advanced_ or _experimental_ view you can t
 This can also be done in the _shift Admin_ view.
 
 All bug fixes currently in transmission trunk are included.
+"All tickets closed by  release 2.74":https://trac.transmissionbt.com/query?milestone=2.74&group=component&order=severity
+"All tickets closed by  release 2.75":https://trac.transmissionbt.com/query?milestone=2.75&group=component&order=severity
 Also included, among several others, are many additional bug fixes and enhancements not limited to:
 "Prefetching of magnetized metadata right away":https://trac.transmissionbt.com/ticket/3253#comment:11
 "Improve "No Data Found" error message and recovery behavior":https://trac.transmissionbt.com/ticket/4537#comment:4
