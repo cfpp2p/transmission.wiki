@@ -1,4 +1,4 @@
-The [TurboT branch](https://github.com/cfpp2p/transmission/tree/TurboT/r13316_2.52%7D) is an experimental implementation of https://trac.transmissionbt.com/ticket/4262 (Delete individual files). Inspired and developed by x190, TurboT is considered stable but experimental. Fully functional for Mac, Linux and embedded systems. Since it is dependent on https://trac.transmissionbt.com/ticket/532 (Collect unwanted, but received, blocks in a separate file) that functionality is implicit. Download the TurboT repository as a .zip file [here.](https://github.com/cfpp2p/transmission/archive/TurboT.zip)
+The [TurboT branch](https://github.com/cfpp2p/transmission/tree/TurboT/r11889_2.21) is an experimental implementation of https://trac.transmissionbt.com/ticket/4262 (Delete individual files). Inspired and developed by x190, TurboT is considered stable but experimental. Fully functional for Mac, Linux and embedded systems. Since it is dependent on https://trac.transmissionbt.com/ticket/532 (Collect unwanted, but received, blocks in a separate file) that functionality is implicit. Download the TurboT repository as a .zip file [here.](https://github.com/cfpp2p/transmission/archive/TurboT.zip)
 
 Your settings.json "incomplete-dir-enabled" entry **must** be set to true for TurboT. This is _**required**_ !!
 * "incomplete-dir-enabled": true,
@@ -30,9 +30,11 @@ see:
 
 
 TurboT Mac client is considered stable and secure.
+TurboT Web client is also kept up to date.
 
-For Linux, Mac, or Windows use the daemon with "Transmission Remote GUI", currently at version 4.1
+For Linux, Mac, or Windows you can use the daemon with "Transmission Remote GUI", currently at version 4.1
 [Transmission Remote GUI](http://code.google.com/p/transmisson-remote-gui/)
 
-It is **not** recomended to use GTK, QT and Web clients in TurboT. These have not been updated in quite a while as to any security or bug fixes, although the the rest of the code has been updated as needed.
+It is **not** recommended to use GTK or QT clients in TurboT. These have not been updated in quite a while as to any security or bug fixes, although the the rest of the code has been updated as needed.
 
+Besides including #4262 and #532, TurboT has DHT blocklist support, magnet-prefetch enabled by default, and IPv6 support is disabled. Neither the 'TurboT' or 'TurboTransmission' name is used for tracker/peer communication.
