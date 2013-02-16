@@ -2,8 +2,8 @@ The _svn/trunk_ branch repository contains everything you need to compile Transm
 
 TurboT wiki is "here.":https://github.com/cfpp2p/transmission/wiki/TurboT
 
-For Mac users you will find a pre-compiled version from transmission ticket 532. Download via the dropbox link at "comment 176":https://trac.transmissionbt.com/ticket/532#comment:176.
-A mirror is "here.":http://computerfixpro.com/Transmission_r13660.zip
+For Mac users you will find a pre-compiled version from transmission ticket 532. Download via the link at "comment 199":https://trac.transmissionbt.com/ticket/532#comment:199.
+A mirror is "here.":http://computerfixpro.com/TransmissionMac27x-pcTMPr13960.zip
 
 December 28, 2012
 And now in the "master branch":https://github.com/cfpp2p/transmission/tree/master is a customized web client for this _temporary PIECE_ fork version of transmission. Download the "repository files here":https://github.com/cfpp2p/transmission/archive/master.zip and replace the installed web-client files with those.
