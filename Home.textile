@@ -7,7 +7,7 @@ Bug fixes and enhancements through version 2.77+ (core) and 2.82+ (except rename
 TurboT wiki is "here.":https://github.com/cfpp2p/transmission/wiki/TurboT
 
 For Mac users you will find a pre-compiled version from transmission ticket 532. Download via the link at "comment 204":https://trac.transmissionbt.com/ticket/532#comment:204
-A mirror is "here.":http://computerfixpro.com/TransmissionMac27x-pcTMPr14075.zip
+A mirror is "here":http://computerfixpro.com/TransmissionMac27x-pcTMPr14075.zip
 
 For Windows users you will find the executables on  "Sourceforge":http://sourceforge.net/projects/transmissiondaemon/.
 A mirror is "here.":http://computerfixpro.com/transmission-daemon-win-executables.zip
