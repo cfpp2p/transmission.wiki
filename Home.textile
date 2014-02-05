@@ -11,8 +11,8 @@ A mirror is "here":http://computerfixpro.com/TransmissionMac27x-pcTMPr14075.zip
 
 For Windows users you will find the executables on  "Sourceforge":http://sourceforge.net/projects/transmissiondaemon/.
 Mirrors are here:
-"32 bit transmission bittorrent":http://transmissionbt.net/transmission-daemon-win-executables-20140114.zip
-"64 bit transmission bittorrent":http://transmissionbt.net/transmission-daemon-x64-executables-20140113.zip
+"32 bit transmission bittorrent":http://transmissionbt.net/transmission-daemon-win-executables-20140130.zip
+"64 bit transmission bittorrent":http://transmissionbt.net/transmission-daemon-x64-executables-20140130.zip
 
 December 28, 2012
 And now in the "master branch":https://github.com/cfpp2p/transmission/tree/master is a customized web client for this _temporary PIECE_ fork version of transmission. Download the "repository files here":https://github.com/cfpp2p/transmission/archive/master.zip and replace the installed web-client files with those.
