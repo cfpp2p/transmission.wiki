@@ -8,7 +8,7 @@ Simply stated, 2.7x core is superbly stable and utterly reliable.
 The included remote GUI port is fine tuned to the daemon.
 
 "Well tested":https://trac.transmissionbt.com/ticket/532#comment:176 , 2.77 core and kept "up to date":https://github.com/cfpp2p/transmission/commits/cygwin
-https://github.com/cfpp2p/transmission/commits/Windows_Daemon_%26_Clients
+"remote GUI":https://github.com/cfpp2p/transmission/commits/Windows_Daemon_%26_Clients
 with "latest updates":https://trac.transmissionbt.com/report/9
 Bug fixes and enhancements through version 2.77+ (core) and 2.82+ (except rename).
 
