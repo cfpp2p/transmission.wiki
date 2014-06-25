@@ -22,7 +22,7 @@ For Windows users you will find the executables on  "Sourceforge":http://sourcef
 Mirrors are here:
 "32 bit transmission bittorrent":http://transmissionbt.net/transmission-daemon-win-executables-20140625.zip
 "64 bit transmission bittorrent":http://transmissionbt.net/transmission-daemon-x64-executables-20140625.zip
-"remote GUI":http://transmissionbt.net/Win_GUI-052314.zip
+"remote GUI":http://computerfixpro.com/Win_GUI-052314.zip
 
 December 28, 2012
 And now in the "master branch":https://github.com/cfpp2p/transmission/tree/master is a customized web client for this _temporary PIECE_ fork version of transmission. Download the "repository files here":https://github.com/cfpp2p/transmission/archive/master.zip and replace the installed web-client files with those.
