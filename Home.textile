@@ -12,7 +12,7 @@ The included remote GUI port is fine tuned to the daemon.
 "Well tested":https://trac.transmissionbt.com/ticket/532#comment:176 , 2.77 core and kept "up to date":https://github.com/cfpp2p/transmission/commits/cygwin
 "remote GUI":https://github.com/cfpp2p/transmission/commits/Windows_Daemon_%26_Clients
 with "latest updates":https://trac.transmissionbt.com/report/9
-Bug fixes and enhancements through version 2.77+ (core) and 2.83+ (except rename).
+Bug fixes and enhancements through version 2.77+ (core) and 2.84+ (trunk, except rename).
 
 
 TurboT wiki is "here.":https://github.com/cfpp2p/transmission/wiki/TurboT
@@ -22,9 +22,9 @@ A mirror is "here":http://computerfixpro.com/TransmissionMac27x-pcTMPr14075.zip
 
 For Windows users you will find the executables on  "Sourceforge":http://sourceforge.net/projects/transmissiondaemon/.
 Mirrors are here:
-"32 bit transmission bittorrent":http://transmissionbt.net/transmission-daemon-win-executables-20140708.zip
-"64 bit transmission bittorrent":http://transmissionbt.net/transmission-daemon-x64-executables-20140708.zip
-"remote GUI":http://transmissionbt.net/Win_GUI-053014.zip
+"32 bit transmission bittorrent":http://transmissionbt.net/transmission-daemon-win-executables-20140731.zip
+"64 bit transmission bittorrent":http://transmissionbt.net/transmission-daemon-x64-executables-20140731.zip
+"remote GUI":http://transmissionbt.net/Win_GUI-080614.zip
 
 December 28, 2012
 And now in the "master branch":https://github.com/cfpp2p/transmission/tree/master is a customized web client for this _temporary PIECE_ fork version of transmission. Download the "repository files here":https://github.com/cfpp2p/transmission/archive/master.zip and replace the installed web-client files with those.
