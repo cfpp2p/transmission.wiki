@@ -1,4 +1,4 @@
-Farther below explains streaming guidelines and advanced streaming.
+Further below explains streaming guidelines and advanced streaming.
 For now I wish to explain how simple it can be to stream files.
 
 1.) Torrent should be paused.
