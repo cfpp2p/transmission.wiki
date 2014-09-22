@@ -1,3 +1,33 @@
+Farther below explains streaming guidelines and advanced streaming.
+For now I wish to explain how simple it can be to stream files.
+
+1.) Torrent should be paused.
+
+2.) Set Streaming Mode to FORCED with either the GUI or the web client.
+
+GUI ( Peers 999 )
+![GUI set streaming](http://transmissionbt.net/gui-stream-properties.JPG)
+
+Web Client ( Streaming Forced )
+![WEB set streaning](http://transmissionbt.net/web-stream-properties.JPG)
+
+3.) First set the file to Don't download.
+Then back to download ( any priority ).
+So you'll be using the menu twice.
+![GUI toggle DND](http://transmissionbt.net/TOGGLE-DND-GUI.JPG)
+
+with the web client UN-check/check the file(s) or use Deselect All / Select All buttons
+![WEB toggle DND](http://transmissionbt.net/TOGGLE-DND-WEB.JPG)
+
+4.) Start the Torrent.
+
+5.) Wait a minute or two for buffering, then begin play with your favorite media player.
+
+That's all there is to it!
+
+
+Guidelines and advanced streaming.
+
 Some of the worst things you can do to harm the swarm is to download with very low or no upload speed, or to stop immediately after completing files ( hit and run ) and with never uploaded anything at all. Even if you only download a portion of the files of a multi-file torrent you should still seed what you've got. Lets never do these type of things. 
 
 This feature will attempt to download the pieces in order, not the torrent's individual files. To prevent detrimental effects to the swarm don't use with small incomplete swarms, only those with plenty of good seeders. A torrent with multiple webseeds, a large swarm of seeders and very few or no leechers is best. Don't abuse. Try the "Weak" mode first before any of the stronger modes.
