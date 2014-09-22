@@ -6,17 +6,21 @@ For now I wish to explain how simple it can be to stream files.
 2.) Set Streaming Mode to FORCED with either the GUI or the web client.
 
 GUI ( Peers 999 )
+
 ![GUI set streaming](http://transmissionbt.net/gui-stream-properties.JPG)
 
 Web Client ( Streaming Forced )
+
 ![WEB set streaning](http://transmissionbt.net/web-stream-properties.JPG)
 
 3.) First set the file to Don't download.
 Then back to download ( any priority ).
 So you'll be using the menu twice.
+
 ![GUI toggle DND](http://transmissionbt.net/TOGGLE-DND-GUI.JPG)
 
 with the web client UN-check/check the file(s) or use Deselect All / Select All buttons
+
 ![WEB toggle DND](http://transmissionbt.net/TOGGLE-DND-WEB.JPG)
 
 4.) Start the Torrent.
