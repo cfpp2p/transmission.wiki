@@ -14,7 +14,7 @@ The included remote GUI port is fine tuned to the daemon.
 with "latest updates":https://trac.transmissionbt.com/report/9
 Bug fixes and enhancements through version 2.77+ (core) and 2.84+ (trunk, except rename).
 
-November 12, 2014  The best place to obtain up to date support is http://sourceforge.net/p/transmissiondaemon/discussion/ The enhancements and usage there apply generally to all platforms and specifically supersede what is presented in the direct github wiki.
+November 12, 2014  The best place to obtain up to date support is http://sourceforge.net/p/transmissiondaemon/discussion/ The enhancements and usage there apply generally to all *_platforms_* and specifically supersede what is presented in the direct github wiki.
 
 TurboT wiki is "here.":https://github.com/cfpp2p/transmission/wiki/TurboT
 
