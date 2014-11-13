@@ -14,6 +14,7 @@ The included remote GUI port is fine tuned to the daemon.
 with "latest updates":https://trac.transmissionbt.com/report/9
 Bug fixes and enhancements through version 2.77+ (core) and 2.84+ (trunk, except rename).
 
+November 12, 2014  The best place to obtain up to date support is http://sourceforge.net/p/transmissiondaemon/discussion/ The enhancements and usage there apply generally to all platforms and specifically supersede what is presented in the direct github wiki.
 
 TurboT wiki is "here.":https://github.com/cfpp2p/transmission/wiki/TurboT
 
@@ -22,8 +23,8 @@ A mirror is "here":http://computerfixpro.com/TransmissionMac27x-pcTMPr14075.zip
 
 For Windows users you will find the executables on  "Sourceforge":http://sourceforge.net/projects/transmissiondaemon/.
 Mirrors are here:
-"32 bit transmission bittorrent":http://transmissionbt.net/transmission-daemon-win-executables-20140919.zip
-"64 bit transmission bittorrent":http://transmissionbt.net/transmission-daemon-x64-executables-20140919.zip
+"32 bit transmission bittorrent":http://transmissionbt.net/transmission-daemon-win-executables-20141031.zip
+"64 bit transmission bittorrent":http://transmissionbt.net/transmission-daemon-x64-executables-20141031.zip
 "remote GUI":http://transmissionbt.net/Win_GUI-080614.zip
 
 December 28, 2012
