@@ -15,7 +15,7 @@ with "latest updates":https://trac.transmissionbt.com/report/9
 Bug fixes and enhancements through version 2.77+ (core) and 2.84+ (trunk, except rename).
 
 November 12, 2014  The best place to obtain up to date support is
-http://sourceforge.net/p/transmissiondaemon/discussion/
+"sourceforge discussion":http://sourceforge.net/p/transmissiondaemon/discussion/
 The enhancements and usage there apply generally to *_all platforms_*
 and specifically supersede what is presented in the direct github wiki.
 
