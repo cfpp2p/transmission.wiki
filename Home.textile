@@ -7,28 +7,33 @@ Simply stated, 2.7x core is extremely stable and reliable. You won't
 have to worry about running it for extended days and having it quit
 on you unexpectedly.
 
-The included remote GUI port is fine tuned to the daemon.
-
 "Well tested":https://trac.transmissionbt.com/ticket/532#comment:176 , 2.77 core and kept "up to date":https://github.com/cfpp2p/transmission/commits/cygwin
 "remote GUI":https://github.com/cfpp2p/transmission/commits/Windows_Daemon_%26_Clients
 with "latest updates":https://trac.transmissionbt.com/report/9
 Bug fixes and enhancements through version 2.77+ (core) and 2.84+ (trunk, except rename).
 
-November 12, 2014  The best place to obtain up to date support is
-"sourceforge discussion":http://sourceforge.net/p/transmissiondaemon/discussion/
-The enhancements and usage there apply generally to *_all platforms_*
-and specifically supersede what is presented in the direct github wiki.
+The included remote GUI port is fine tuned to the daemon.
+How to "compile the enhanced remote GUI":https://github.com/cfpp2p/transmission/wiki/Compile-enhanced--remote-GUI
+How to compile "MAC daemon and remote GUI":https://github.com/cfpp2p/transmission/wiki/MAC-daemon-and-remote-GUI
 
-TurboT wiki is "here.":https://github.com/cfpp2p/transmission/wiki/TurboT
+It is highly recommended to replace the web client files with those of "cfpp2p transmission enhanced web client":https://github.com/cfpp2p/transmission/archive/master.zip
 
-For Mac users you will find a pre-compiled version from transmission ticket 532. Download via the link at "comment 204":https://trac.transmissionbt.com/ticket/532#comment:204
+It is recommended that Mac users "compile the daemon and remote GUI":https://github.com/cfpp2p/transmission/wiki/MAC-daemon-and-remote-GUI 
+There is an _**old**_ pre-compiled Mac native version from transmission ticket 532. Download via the link at "comment 204":https://trac.transmissionbt.com/ticket/532#comment:204
 A mirror is "here":http://computerfixpro.com/TransmissionMac27x-pcTMPr14075.zip
 
-For Windows users you will find the executables on  "Sourceforge":http://sourceforge.net/projects/transmissiondaemon/.
+For Windows users you will find the most recent executables on  "Sourceforge":http://sourceforge.net/projects/transmissiondaemon/.
 Mirrors are here:
 "32 bit transmission bittorrent":http://transmissionbt.net/transmission-daemon-win-executables-20141031.zip
 "64 bit transmission bittorrent":http://transmissionbt.net/transmission-daemon-x64-executables-20141031.zip
 "remote GUI":http://transmissionbt.net/Win_GUI-080614.zip
+
+November 12, 2014  The best place to obtain up to date general support is
+"sourceforge discussion":http://sourceforge.net/p/transmissiondaemon/discussion/
+The enhancements and usage there apply synonymously to *_all platforms_*
+and specifically supersede what is presented in the direct github wiki.
+
+Historical TurboT wiki is "here.":https://github.com/cfpp2p/transmission/wiki/TurboT
 
 December 28, 2012
 And now in the "master branch":https://github.com/cfpp2p/transmission/tree/master is a customized web client for this _temporary PIECE_ fork version of transmission. Download the "repository files here":https://github.com/cfpp2p/transmission/archive/master.zip and replace the installed web-client files with those.
@@ -45,7 +50,7 @@ Also included, among several others, are many additional bug fixes and enhanceme
 "Improve "No Data Found" error message and recovery behavior":https://trac.transmissionbt.com/ticket/4537#comment:4
 "Make it possible to choose what files to download after getting magnet metadata":https://trac.transmissionbt.com/ticket/4808#comment:10
 "Seeding progress bars do not show in Web UI":https://trac.transmissionbt.com/ticket/4621
-"The correct implentation of Blocklists loaded in Transmission should be used to filter DHT communication":https://trac.transmissionbt.com/ticket/4016
+"The correct implementation of Blocklists loaded in Transmission should be used to filter DHT communication":https://trac.transmissionbt.com/ticket/4016
 and of course
 "Collect unwanted, but received, blocks in a separate file":https://trac.transmissionbt.com/ticket/532
 
