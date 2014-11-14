@@ -1,5 +1,5 @@
-Compile the daemon from the source of [cfpp2p transmission github](https://github.com/cfpp2p/transmission/archive/svn/trunk.zip)
-Follow the instructions from [transmission forum](https://forum.transmissionbt.com/viewtopic.php?f=4&t=15167)
-Replace the web client files with [cfpp2p transmission enhanced web client](https://github.com/cfpp2p/transmission/archive/master.zip)
-Download the [enhanced transmission remote GUI](http://transmissionbt.net/transgui-i386-darwin-20140731.zip)
-Or compile yourself [transmission remote gui](http://code.google.com/p/transmisson-remote-gui/) from the [enhanced cfpp2p github source](https://github.com/cfpp2p/transmission/tree/Windows_Daemon_%26_Clients/WINdows_GUI/source) To compile the remote GUI you will need to get [lazarus-0.9.30-fpc-2.4.2](http://sourceforge.net/projects/lazarus/files/Lazarus%20Mac%20OS%20X%20i386/Old%20releases/Lazarus%200.9.30/)
+Compile the daemon from the source of [cfpp2p transmission github](https://github.com/cfpp2p/transmission/archive/svn/trunk.zip).
+Follow the instructions from [transmission forum](https://forum.transmissionbt.com/viewtopic.php?f=4&t=15167).
+Replace the web client files with [cfpp2p transmission enhanced web client](https://github.com/cfpp2p/transmission/archive/master.zip).
+Download the [enhanced transmission remote GUI](http://transmissionbt.net/transgui-i386-darwin-20140731.zip).
+Or compile yourself [transmission remote gui](http://code.google.com/p/transmisson-remote-gui/) from the [enhanced cfpp2p github source](https://github.com/cfpp2p/transmission/tree/Windows_Daemon_%26_Clients/WINdows_GUI/source). To compile the remote GUI you will need [lazarus-0.9.30-fpc-2.4.2](http://sourceforge.net/projects/lazarus/files/Lazarus%20Mac%20OS%20X%20i386/Old%20releases/Lazarus%200.9.30/).
