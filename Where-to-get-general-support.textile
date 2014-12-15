@@ -1,0 +1,9 @@
+December 15, 2014
+The best place to obtain up to date general support is
+"sourceforge discussion":http://sourceforge.net/p/transmissiondaemon/discussion/
+The enhancements and usage there apply synonymously to *_all platforms_*
+and specifically supersede what is presented in the direct github wiki.
+
+For the regular features of transmission the official website support system is quite adequate.
+"forum.transmissionbt.com":https://forum.transmissionbt.com/
+"trac.transmissionbt.com":https://trac.transmissionbt.com/
