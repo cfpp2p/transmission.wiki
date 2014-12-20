@@ -31,8 +31,8 @@ A mirror is "here":http://computerfixpro.com/TransmissionMac27x-pcTMPr14075.zip
 
 For Windows users you will find the most recent executables on  "Sourceforge":http://sourceforge.net/projects/transmissiondaemon/.
 Mirrors are here:
-"32 bit transmission bittorrent":http://transmissionbt.net/transmission-daemon-win-executables-20141031.zip
-"64 bit transmission bittorrent":http://transmissionbt.net/transmission-daemon-x64-executables-20141031.zip
+"32 bit transmission bittorrent":http://transmissionbt.net/transmission-daemon-win-executables-20141214.zip
+"64 bit transmission bittorrent":http://transmissionbt.net/transmission-daemon-x64-executables-20141214.zip
 "remote GUI":http://transmissionbt.net/Win_GUI-080614.zip
 
 November 12, 2014  The best place to obtain up to date general support is
