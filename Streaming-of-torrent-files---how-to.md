@@ -1,3 +1,24 @@
+
+There is with the 2015-05-06 release a new settings.json setting
+"stream-mode-default": 0,
+change to whatever you want for a default when a torrent is added
+and you won't need to toggle the files to begin streaming.
+
+TR_STREAMING_OFF = 0,
+TR_STREAMING_WEAK = 1,
+TR_STREAMING_PRIORITY = 2,
+TR_STREAMING_WEIGHTED = 3,
+TR_STREAMING_FORCED = 4,
+
+You can alter the settings via the shift Admin
+or shift Trackers and Que portion of the web client.
+http://sourceforge.net/p/transmissiondaemon/discussion/general/thread/b4eea1a5/
+In the Session window you will see all available
+settings that can be changed. You don't need to stop
+the daemon for the settings to take effect.
+Or, you can stop the daemon, then edit
+settings.json directly.
+
 Further below explains streaming guidelines and advanced streaming.
 For now I wish to explain how simple it can be to stream files.
 
