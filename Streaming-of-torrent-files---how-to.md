@@ -5,9 +5,13 @@ change to whatever you want for a default when a torrent is added
 and you won't need to toggle the files to begin streaming.
 
 TR_STREAMING_OFF = 0,
+
 TR_STREAMING_WEAK = 1,
+
 TR_STREAMING_PRIORITY = 2,
+
 TR_STREAMING_WEIGHTED = 3,
+
 TR_STREAMING_FORCED = 4,
 
 You can alter the settings via the shift Admin
