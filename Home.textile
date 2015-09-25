@@ -26,14 +26,17 @@ How to compile "MAC daemon and remote GUI":https://github.com/cfpp2p/transmissio
 It is highly recommended to replace the web client files with those of "cfpp2p transmission enhanced web client":https://github.com/cfpp2p/transmission/archive/master.zip
 
 It is recommended that Mac users "compile the daemon and remote GUI":https://github.com/cfpp2p/transmission/wiki/MAC-daemon-and-remote-GUI 
-There is an _**old**_ pre-compiled Mac native version from transmission ticket 532. Download via the link at "comment 204":https://trac.transmissionbt.com/ticket/532#comment:204
-A mirror is "here":http://computerfixpro.com/TransmissionMac27x-pcTMPr14075.zip
+There is an _older_ pre-compiled Mac native version from transmission ticket 532. Download via the link at "comment 220":https://trac.transmissionbt.com/ticket/532#comment:220
+Native compile mirror is "here":http://transmissionbt.net/Transmission-MAC-v276-t532-072015.zip
+"The Mac remote GUI":transgui-i386-darwin-20150605.zip
 
 For Windows users you will find the most recent executables on  "Sourceforge":http://sourceforge.net/projects/transmissiondaemon/.
 Mirrors are here:
-"32 bit transmission bittorrent":http://transmissionbt.net/transmission-daemon-win-executables-20150506.zip
-"64 bit transmission bittorrent":http://transmissionbt.net/transmission-daemon-x64-executables-20150506.zip
-"remote GUI":http://transmissionbt.net/Win_GUI-080614.zip
+"32 bit transmission bittorrent":http://transmissionbt.net/trs-D-150911.zip
+"64 bit transmission bittorrent":http://transmissionbt.net/trsD64-150911.zip
+"remote GUI":http://transmissionbt.net/Windows-GUI-062115.zip
+"Mac remote GUI":transgui-i386-darwin-20150605.zip
+
 
 November 12, 2014  The best place to obtain up to date general support is
 "sourceforge discussion":http://sourceforge.net/p/transmissiondaemon/discussion/
