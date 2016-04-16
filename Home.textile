@@ -1,4 +1,4 @@
-December 15, 2014
+April 15, 2016
 The best place to obtain up to date general support is
 "sourceforge discussion":http://sourceforge.net/p/transmissiondaemon/discussion/
 The enhancements and usage there apply synonymously to *_all platforms_*
@@ -32,9 +32,9 @@ Native compile mirror is "here":http://transmissionbt.net/Transmission-MAC-v276-
 
 For Windows users you will find the most recent executables on  "Sourceforge":http://sourceforge.net/projects/transmissiondaemon/.
 Mirrors are here:
+"update-32bit-and-64bit":http://transmissionbt.net/update-32bit-and-64bit-041516.zip
 "32 bit transmission bittorrent":http://transmissionbt.net/trs-D-160116.zip
 "64 bit transmission bittorrent":http://transmissionbt.net/trsD64-160116.zip
-"remote GUI":http://transmissionbt.net/Windows-GUI-062115.zip
 "Mac remote GUI":http://transmissionbt.net/transgui-i386-darwin-20150605.zip
 
 
