@@ -1,4 +1,12 @@
-[Build Transmission Remote GUI](http://sourceforge.net/p/transgui/code/975/tree/wiki/Building.wiki) from the [enhanced source](https://github.com/cfpp2p/transmission/tree/Windows_Daemon_%26_Clients) [Download ZIP] unzip **\WINdows_GUI\source\** or [here](http://transmissionbt.net/enhanced-tr_GUI-source.zip) To compile the remote GUI you will need to download lazarus-0.9.30-fpc-2.4.2 from the **OLD** releases for your particular platform. _Example_: [Lazarus Linux i386 DEB / Old releases / Lazarus 0.9.30](http://sourceforge.net/projects/lazarus/files/Lazarus%20Linux%20i386%20DEB/Old%20releases/Lazarus%200.9.30/).
+### April 18, 2016
+It is now recommended to compile the enhanced remote-GUI from source maintained at https://github.com/cfpp2p/transmisson-remote-gui
+***
+[Build Transmission Remote GUI](http://sourceforge.net/p/transgui/code/975/tree/wiki/Building.wiki) from the [enhanced source](https://github.com/cfpp2p/transmission/tree/Windows_Daemon_%26_Clients) [Download ZIP] unzip **\WINdows_GUI\source\** or [here](http://transmissionbt.net/enhanced-tr_GUI-source.zip) To compile the remote GUI you will need to download lazarus-0.9.30-fpc-2.4.2 from the **OLD** releases for your particular platform.
+
+#####Examples##
+* [Lazarus Linux i386 DEB / Old releases / Lazarus 0.9.30](http://sourceforge.net/projects/lazarus/files/Lazarus%20Linux%20i386%20DEB/Old%20releases/Lazarus%200.9.30/).
+* [Lazarus Windows 32 bits / Old releases / Lazarus 0.9.30](https://sourceforge.net/projects/lazarus/files/Lazarus%20Windows%2032%20bits/Old%20releases/Lazarus%200.9.30/).
+* [Lazarus Mac OS X i386 / Old releases / Lazarus 0.9.30](http://sourceforge.net/projects/lazarus/files/Lazarus%20Mac%20OS%20X%20i386/Old%20releases/Lazarus%200.9.30/).
 
 Make sure you have working [http://lazarus.freepascal.org Lazarus] and [http://www.freepascal.org Free Pascal] compiler installed. 
 
