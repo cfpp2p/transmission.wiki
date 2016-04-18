@@ -4,6 +4,8 @@ Replace the web client files with [cfpp2p transmission enhanced web client](http
 Download [enhanced transmission remote GUI](https://github.com/cfpp2p/transmission/tree/Windows_Daemon_%26_Clients) [Download ZIP] unzip, **MAC-transmission-remote-GUI** directory or [enhanced transmission remote GUI](http://transmissionbt.net/transgui-i386-darwin-20150605.zip).
 Or compile yourself from [source](https://github.com/cfpp2p/transmission/tree/Windows_Daemon_%26_Clients) [Download ZIP] unzip **\WINdows_GUI\source\** or [here](http://transmissionbt.net/enhanced-tr_GUI-source.zip) then [Build Transmission Remote GUI from source](http://sourceforge.net/p/transgui/code/975/tree/wiki/Building.wiki) To compile the remote GUI you will need [lazarus-0.9.30-fpc-2.4.2](http://sourceforge.net/projects/lazarus/files/Lazarus%20Mac%20OS%20X%20i386/Old%20releases/Lazarus%200.9.30/).
 
+_**April 18,2016**_ It is now recommended to compile the enhanced remote-GUI from source maintained at https://github.com/cfpp2p/transmisson-remote-gui
+
 Make sure you have working [http://lazarus.freepascal.org Lazarus] and [http://www.freepascal.org Free Pascal] compiler installed. 
 
 Download the sources archive and extract it to some folder.
