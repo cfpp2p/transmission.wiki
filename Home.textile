@@ -32,9 +32,10 @@ Native compile mirror is "here":http://transmissionbt.net/Transmission-MAC-v276-
 
 For Windows users you will find the most recent executables on  "Sourceforge":http://sourceforge.net/projects/transmissiondaemon/.
 Mirrors are here:
-"update-32bit-and-64bit":http://transmissionbt.net/update-32bit-and-64bit-041516.zip
+"update-32bit-and-64bit":http://transmissionbt.net/update-32bit-and-64bit-042016.zip
 "32 bit transmission bittorrent":http://transmissionbt.net/trs-D-160116.zip
 "64 bit transmission bittorrent":http://transmissionbt.net/trsD64-160116.zip
+"command-line-tools-042216.zip":http://transmissionbt.net/transmission-command-line-tools-042216.zip
 "Mac remote GUI":http://transmissionbt.net/transgui-i386-darwin-20150605.zip
 
 
