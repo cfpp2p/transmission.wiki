@@ -1,4 +1,11 @@
-2.77 core
+September 23, 2016
+"https://trac.transmissionbt.com/ticket/6168#comment:1":https://trac.transmissionbt.com/ticket/6168#comment:1
+Official trac and svn are a bit in disarray with a full or partial move to github pending. I will continue to monitor official (trac, svn, github, etc.) issues, changes and source for any pertinence to the 2.77 core and resolve such.
+
+___
+
+
+*_2.77 core_*
 
 _May 6, 2016 -- Official 2.9x branch remains as described below per 2.8x._
 _And for those reasons cfpp2p fork of transmission will not be utilizing_
@@ -17,11 +24,11 @@ on you unexpectedly.
 
 The included remote GUI port is fine tuned to the daemon released here.
 
-https://github.com/cfpp2p/transmission/commits/svn/trunk
+"https://github.com/cfpp2p/transmission/commits/svn/trunk":https://github.com/cfpp2p/transmission/commits/svn/trunk
 
-https://github.com/cfpp2p/transmission/commits/cygwin
+"https://github.com/cfpp2p/transmission/commits/cygwin":https://github.com/cfpp2p/transmission/commits/cygwin
 
-https://github.com/cfpp2p/transmission/commits/Windows_Daemon_%26_Clients
+"https://github.com/cfpp2p/transmission/commits/Windows_Daemon_%26_Clients":https://github.com/cfpp2p/transmission/commits/Windows_Daemon_%26_Clients
 
 
 The February 8, 2014 release already included the updates to the DHT and fixed an insignificant
