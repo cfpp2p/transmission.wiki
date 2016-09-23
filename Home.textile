@@ -1,5 +1,5 @@
 September 23, 2016
-https://trac.transmissionbt.com/ticket/6168#comment:1
+"https://trac.transmissionbt.com/ticket/6168#comment:1":https://trac.transmissionbt.com/ticket/6168#comment:1
 Official trac and svn are a bit in disarray with a full or partial move to github pending. I will continue to monitor official (trac, svn, github, etc.) issues, changes and source for any pertinence to the 2.77 core and resolve such.
 
 August 22, 2016
