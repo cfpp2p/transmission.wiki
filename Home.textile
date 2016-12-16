@@ -10,6 +10,12 @@ and specifically supersede what is presented in the direct github wiki.
 
 The _svn/trunk_ branch repository contains everything you need to compile Transmission. The libevent library (svn:external in upstream) is folded in using subtree merge. So just git-clone and you're ready to build. If you plan to submit patches upstream please pay special attention when creating them so that they do not include any of the git specific files. You can download the repository "here":https://github.com/cfpp2p/transmission/archive/svn/trunk.zip. For compiling under Windows cygwin "use this":https://github.com/cfpp2p/transmission/archive/cygwin.zip. For Windows there are specific fixes and enhancements necessary, contrary to what you'll read at the official Transmission website.  
 
+*_2.77 core_*
+
+_Official 2.9x branch remains as described below per 2.8x._
+_And for those reasons cfpp2p fork of transmission will not be utilizing_
+_2.8x, 2.9x or higher._
+
 Note that it was decided to maintain and compile the choice 2.7x core
 rather than the somewhat buggy 2.8x core. That is why you will see
 only infrequent and far less bug fixes than the official 2.8x branches.
@@ -29,7 +35,7 @@ How to compile "MAC daemon and remote GUI":https://github.com/cfpp2p/transmissio
 It is highly recommended to replace the web client files with those of "cfpp2p transmission enhanced web client":https://github.com/cfpp2p/transmission/archive/master.zip
 
 It is recommended that Mac users "compile the daemon and remote GUI":https://github.com/cfpp2p/transmission/wiki/MAC-daemon-and-remote-GUI 
-There is an _older_ pre-compiled Mac native version from transmission ticket 532. Download via the link at "comment 220":https://trac.transmissionbt.com/ticket/532#comment:220
+There is an _older_ pre-compiled Mac native version from transmission ticket 532. Download via the link at "comment 221":https://trac.transmissionbt.com/ticket/532#comment:221
 Native compile mirror is "here":http://transmissionbt.net/Transmission-MAC-v276-t532-072015.zip
 "The Mac remote GUI":http://transmissionbt.net/transgui-i386-darwin-20150605.zip
 
