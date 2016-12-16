@@ -25,8 +25,10 @@ on you unexpectedly.
 
 "Well tested":https://trac.transmissionbt.com/ticket/532#comment:176 , 2.77 core and kept "up to date":https://github.com/cfpp2p/transmission/commits/cygwin
 "remote GUI":https://github.com/cfpp2p/transmission/commits/Windows_Daemon_%26_Clients
-with "latest updates":https://trac.transmissionbt.com/report/9
-Bug fixes and enhancements through version 2.77+ (core) and 2.84+ (trunk, except rename).
+with "latest updates":https://trac.transmissionbt.com/report/12
+Bug fixes and enhancements through version 2.77+ (core) and 2.9x+ (trunk, except rename).
+"2.9x+ issues":https://github.com/transmission/transmission/issues
+"2.9x+ pulls":https://github.com/transmission/transmission/pulls
 
 The included remote GUI port is fine tuned to the daemon.
 How to "compile the enhanced remote GUI":https://github.com/cfpp2p/transmission/wiki/Compile-enhanced--remote-GUI
