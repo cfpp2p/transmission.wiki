@@ -3,7 +3,7 @@
 
 *     This fork has many additional bug fixes and enhancements
 *     including, among several others, and not limited to:
-*     Elimination of most instances of "Error: invalid or corrupt torrent file"
+*     Eliminate falsely reporting "Error: invalid or corrupt torrent file"
 *     Stream ( pieces in order ) any of the torrent's files
 *     Prefetching of magnetized metadata right away
 *     Easy recovery for “Error: No data found! Ensure your drives are connected or use...”
