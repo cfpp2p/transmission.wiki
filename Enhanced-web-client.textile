@@ -1,0 +1,9 @@
+*Enhanced web client*
+
+"https://github.com/cfpp2p/transmission/releases/download/2.77plus14734-9/web-063017.zip":https://github.com/cfpp2p/transmission/releases/download/2.77plus14734-9/web-063017.zip
+or
+"https://github.com/cfpp2p/transmission/archive/master.zip":https://github.com/cfpp2p/transmission/archive/master.zip
+can be used to access some of the additional features.
+Delete the installed web client files and copy these to your web interface location.
+Reference "https://trac.transmissionbt.com/wiki/MovedToGitHub/EnvironmentVariables#StandardVariablesUsedByTransmission":https://trac.transmissionbt.com/wiki/MovedToGitHub/EnvironmentVariables#StandardVariablesUsedByTransmission
+and "https://github.com/transmission/transmission/wiki/Environment-Variables#standard-variables-used-by-transmission":https://github.com/transmission/transmission/wiki/Environment-Variables#standard-variables-used-by-transmission
