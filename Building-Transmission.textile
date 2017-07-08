@@ -18,7 +18,7 @@ and "https://github.com/transmission/transmission/wiki/Environment-Variables#sta
 *Additional Debian instructions*
 
 If you get a message like _**error: cannot find input file: 'po/Makefile.in.in'**_
-Copying Makefile.in.in from http://transmissionbt.net/poMakefile-inin.zip
+Copying Makefile.in.in from "http://transmissionbt.net/poMakefile-inin.zip":http://transmissionbt.net/poMakefile-inin.zip
 to transmission's source directory **po/** should fix this.
 Additional information: "https://github.com/cfpp2p/transmission/issues/8#issuecomment-313449168":https://github.com/cfpp2p/transmission/issues/8#issuecomment-313449168
 
