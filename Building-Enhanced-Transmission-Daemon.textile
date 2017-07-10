@@ -1,4 +1,4 @@
-*Building Transmission*
+*Building Enhanced Transmission Daemon*
 
 See the documentation at
 "https://github.com/transmission/transmission/wiki/Building-Transmission":https://github.com/transmission/transmission/wiki/Building-Transmission
