@@ -3,6 +3,7 @@
 
 *     This fork has many additional bug fixes and enhancements
 *     including, among several others, and not limited to:
+*     All windows versions XP and higher
 *     Eliminate falsely reporting "Error: invalid or corrupt torrent file"
 *     Stream ( pieces in order ) any of the torrent's files
 *     Prefetching of magnetized metadata right away
@@ -19,3 +20,4 @@
 *     Web Client and Desktop GUI Client for Windows included
 *     Configurable options for IPv6
 *     Direct Torrage support
+*     Webseed reimplementation, all known bugs fixed
