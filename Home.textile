@@ -1,4 +1,4 @@
-June 14, 2018
+August 07, 2018
 "https://trac.transmissionbt.com/ticket/6168#comment:1":https://trac.transmissionbt.com/ticket/6168#comment:1
 Official trac and svn are a bit in disarray with a full or partial move to github pending. I will continue to monitor official (trac, svn, github, etc.) issues, changes and source for any pertinence to the 2.77 core and resolve such.
 
@@ -43,10 +43,10 @@ Native compile mirror is "here":http://transmissionbt.net/Transmission-MAC-v276-
 
 For Windows users you will find the most recent executables on  "Sourceforge":http://sourceforge.net/projects/transmissiondaemon/.
 Mirrors are here:
-"32 bit transmission bittorrent":http://transmissionbt.net/trs-D-022818.zip
-"64 bit transmission bittorrent":http://transmissionbt.net/trsD64-022818.zip
+"32 bit transmission bittorrent":http://transmissionbt.net/trs-D-08031818.zip
+"64 bit transmission bittorrent":http://transmissionbt.net/trsD64-08031818.zip
 "Mac remote GUI":http://transmissionbt.net/transgui-i386-darwin-20150605.zip
-"web-client-32bit-and-64bit":http://transmissionbt.net/web-sf-063017.zip
+"web-client-32bit-and-64bit":http://transmissionbt.net/web-cfp-080318.zip
 and the "Releases":https://github.com/cfpp2p/transmission/releases
 
 
