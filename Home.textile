@@ -46,7 +46,7 @@ Mirrors are here:
 "32 bit transmission bittorrent":http://transmissionbt.net/trs-D-080318.zip
 "64 bit transmission bittorrent":http://transmissionbt.net/trsD64-080318.zip
 "Mac remote GUI":http://transmissionbt.net/transgui-i386-darwin-20150605.zip
-"web-client-32bit-and-64bit":http://transmissionbt.net/web-cfp-080318.zip
+"web-client-32bit-and-64bit":http://transmissionbt.net/web-cfp-100518.zip
 and the "Releases":https://github.com/cfpp2p/transmission/releases
 
 
