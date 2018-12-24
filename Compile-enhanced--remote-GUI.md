@@ -1,7 +1,7 @@
 ### April 18, 2016
 It is now recommended to compile the enhanced remote-GUI from source maintained at https://github.com/cfpp2p/transmisson-remote-gui
 ***
-[Build Transmission Remote GUI](http://sourceforge.net/p/transgui/code/975/tree/wiki/Building.wiki) from the [enhanced source](https://github.com/cfpp2p/transmission/tree/Windows_Daemon_%26_Clients) [Download ZIP] unzip **\WINdows_GUI\source\** or [here](http://transmissionbt.net/enhanced-tr_GUI-source.zip) To compile the remote GUI you will need to download lazarus-0.9.30-fpc-2.4.2 from the **OLD** releases for your particular platform.
+[Build Transmission Remote GUI](http://sourceforge.net/p/transgui/code/975/tree/wiki/Building.wiki) from the [enhanced source](https://github.com/cfpp2p/transmission/tree/Windows_Daemon_%26_Clients) [Download ZIP] unzip **\WINdows_GUI\source\** or [here](https://github.com/cfpp2p/transmisson-remote-gui/archive/master.zip) To compile the remote GUI you will need to download lazarus-0.9.30-fpc-2.4.2 from the **OLD** releases for your particular platform.
 
 #####Examples##
 * [Lazarus Linux i386 DEB / Old releases / Lazarus 0.9.30](http://sourceforge.net/projects/lazarus/files/Lazarus%20Linux%20i386%20DEB/Old%20releases/Lazarus%200.9.30/).
