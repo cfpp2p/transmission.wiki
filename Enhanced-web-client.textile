@@ -1,6 +1,6 @@
 *Enhanced web client*
 
-"https://github.com/cfpp2p/transmission/releases/download/2.77plus14734-9/web-063017.zip":https://github.com/cfpp2p/transmission/releases/download/2.77plus14734-9/web-063017.zip
+"http://downloads.sourceforge.net/project/transmission-daemon-cfp/2.77plus14734-15-2/web-cfp-112418.zip":http://downloads.sourceforge.net/project/transmission-daemon-cfp/2.77plus14734-15-2/web-cfp-112418.zip
 or
 "https://github.com/cfpp2p/transmission/archive/master.zip":https://github.com/cfpp2p/transmission/archive/master.zip
 can be used to access some of the additional features.
